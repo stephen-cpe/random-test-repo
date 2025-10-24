@@ -1,0 +1,17 @@
+{
+  "name": "easypark-central",
+  "version": "1.0.0",
+  "description": "Main entry point for EasyPark Central Server",
+  "private": true,
+  "main": "server/server.js",
+  "scripts": {
+    "start-client": "npm start --prefix client",
+    "start-server": "npm start --prefix server",
+    "start": "concurrently \"npm run start-server\" \"npm run start-client\"",
+    "postinstall": "echo 'Installing server dependencies...' && npm install --prefix server && echo 'Installing client dependencies...' && npm install --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
+
